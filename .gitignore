@@ -1,0 +1,20 @@
+# Infrastructure state & secrets
+*.tfstate
+*.tfstate.*
+.terraform/
+*.tfvars
+!*.tfvars.example
+.env
+*.pem
+*.key
+
+# Compiled binaries & archives as guardrail
+*.exe
+*.dll
+*.so
+*.dylib
+*.bin
+*.elf
+*.dmg
+*.zip
+*.7z
