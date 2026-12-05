@@ -22,5 +22,3 @@ The operational flow outlines the full, end-to-end kill chain. Rather than using
 
 Execution procedures are broken down into granular, repeatable steps designed for both manual execution and automated ingestion. Each plan provides the prerequisite environment setups and expected host or kernel artifacts (such as Tetragon and ETW event logs or sandbox telemetry), with machine-readable formats ready for integration into automated validation tooling.
 
-## Notes
-
