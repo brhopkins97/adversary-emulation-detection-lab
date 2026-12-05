@@ -1,3 +1,3 @@
 # Table of contents
 
-* [Page](README.md)
+* [Adversary Emulation & Detection Library](README.md)
