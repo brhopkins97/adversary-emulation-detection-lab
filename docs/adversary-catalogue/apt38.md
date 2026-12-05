@@ -21,7 +21,7 @@ description: >-
 
 ## Overview
 
-
+WIP
 
 ## Acknowledgements and References
 
@@ -29,8 +29,6 @@ Below is a list of reputable threat intelligence sources, community and vendor r
 
 * [https://attack.mitre.org/groups/G0082/](https://attack.mitre.org/groups/G0082/)
 * [https://github.com/tayvano/lazarus-bluenoroff-research](https://github.com/tayvano/lazarus-bluenoroff-research)
-
-
 
 ## Responsible Use Statement
 
