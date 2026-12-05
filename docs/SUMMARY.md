@@ -1,3 +1,3 @@
 # Table of contents
 
-- WIP
+* [Page](README.md)
