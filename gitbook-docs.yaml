@@ -5,4 +5,5 @@ site:
     - type: space
       key: adversary-evals-docs
       title: adversary-evals Docs
-      path: ./
+      content:
+        directory: ./docs
