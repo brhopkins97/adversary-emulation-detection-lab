@@ -1,19 +1,20 @@
 # Adversary Emulation & Detection Library
 
+## Overview
+
 An open-source, [MITRE ATT&CK Evaluations](https://attackevals.github.io/ael/) inspired purple team library pairing automated lab infrastructure (OpenTofu & Ansible) with binary instrumentation, telemetry analysis, and validated detections (Sigma, YARA, eBPF/Tetragon).
 
-## Evaluation Methodology
+Emulation plans provide a reproducible approach to replicating a specific adversary from initial access through collection and exfiltration. Each scenario is structured around real-world threat intelligence and pairs offensive execution mechanics with host, kernel, and cloud telemetry analysis.
 
-Each emulation step is evaluated against host, network, and cloud telemetry using four classification tiers:
+## Emulation Plans
 
-| Outcome | Definition |
-| :--- | :--- |
-| **Prevented** | Endpoint, kernel, or cloud control blocked malicious process execution before completion. |
-| **Alerted** | High-confidence detection rule fired on events with actionable context. |
-| **Logged Only** | Raw telemetry captured (Sysmon, Tetragon, CloudTrail), but no analytic rule triggered. |
-| **Telemetry Gap** | Blind spot in current visibility stack requiring sensor or logging changes. |
+> The below emulation plans are not completed and represent a work in progress
 
-## Active Focus Areas
+| Emulation Plan | Intelligence Summary | Scope & Focus |
+| :--- | :--- | :--- |
+| **DPRK (TraderTraitor / BeaverTail)** | State-sponsored threat actors linked to the Democratic People's Republic of Korea conducting targeted operations against Web3, cryptocurrency, and software engineering sectors via malicious lures and trojanized dependencies. | Web3, Windows, Linux |
 
-* **DPRK / Web3 Operations:** TraderTraitor, BeaverTail, and cross-platform developer supply-chain tradecraft.
-* **Hybrid Telemetry Engineering:** Sysmon, Windows ETW, Cilium/Tetragon eBPF, and AWS CloudTrail & MS Sentinel correlation.
+## Directory Structure
+
+
+## Notes
