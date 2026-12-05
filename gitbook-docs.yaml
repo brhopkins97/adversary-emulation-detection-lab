@@ -1,9 +1,0 @@
-$schema: https://api.gitbook.com/gitbook-docs.yaml
-site:
-  title: adversary-evals
-  structure:
-    - type: space
-      key: adversary-evals-docs
-      title: adversary-evals Docs
-      content:
-        directory: ./docs
