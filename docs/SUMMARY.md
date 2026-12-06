@@ -24,7 +24,7 @@
 
 ## Evaluation Methodology
 
-* [Detection Tiers and Grading](evaluation-methodology/detection-tiers-and-grading.md)
+* [Detection Engineering and Telemetry Grading](evaluation-methodology/detection-engineering-and-telemetry-grading.md)
 
 ## Infrastructure and Tooling
 

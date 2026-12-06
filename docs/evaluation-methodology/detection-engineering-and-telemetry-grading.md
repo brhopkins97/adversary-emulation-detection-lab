@@ -1,0 +1,16 @@
+# Detection Engineering and Telemetry Grading
+
+***
+
+Every adversary evaluation in this library follows a standardized scoring system that I've created for the purpose of consistency and to track the quality of new and existing detections. Rather than treating detection as a binary pass/fail check, each step in an emulation scenario is graded against its underlying observability and containment mechanics, alongside being engineered to minimize cloud and SIEM unit costs.
+
+### Evaluation Grading Tiers
+
+Each technique or kill-chain step executed during a scenario is assigned one of four outcome tiers:
+
+| Tier                                                 | Definition                                                                                                                                                                                       | Proposed Impact                                                                                                                                                                                    |
+| ---------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| <ol><li>Prevented</li></ol>                          | Synchronous runtime enforcement (e.g., Tetragon `Sigkill`, eBPF socket drop, or restrictive security group) terminates the malicious action at the kernel or network boundary before completion. | Breaks the kill chain in real time, preventing downstream stages from executing while emitting a high-fidelity enforcement event to the SIEM.                                                      |
+| <ol start="2"><li>Alerted</li></ol>                  | Asynchronous detection logic (Microsoft Sentinel KQL analytic rule or Sigma rule) triggers a high-confidence incident with actionable process, container, or cloud lineage.                      | The adversary action executed, but we get an accurate alert mapped to the correct underlying ATT\&CK sub-technique.                                                                                |
+| <ol start="3"><li>Logged Only</li></ol>              | Raw telemetry capturing the behavior exists in the host, container, or cloud log pipeline, but no analytic rule fired on the activity.                                                           | Visibility exists for retrospective threat hunting, indicating a detection-logic gap rather than a blind spot. The malicious process still goes ahead.                                             |
+| <ol start="4"><li>Identified Telemetry Gap</li></ol> | Default OS, container, or cloud logging fails to record the underlying syscall, API call, or file mutation.                                                                                      | Requires sensor or configuration changes (e.g., deploying a custom Tetragon `TracingPolicy`, enabling ETW providers, or enabling K8s audit logging) before working detection logic can be written. |
