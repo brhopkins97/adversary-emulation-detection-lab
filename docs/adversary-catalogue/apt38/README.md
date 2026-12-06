@@ -16,6 +16,8 @@ description: >-
 * [Emulation Plan](emulation-plan/)
   * [Scenario A Infrastructure](emulation-plan/scenario-a-infrastructure.md)
   * [Scenario A](emulation-plan/scenario-a.md)
+  * [Scenario B Infrastructure](emulation-plan/scenario-b-infrastructure.md)
+  * [Scenario B](emulation-plan/scenario-b.md)
   * [Plan as YAML](plan-as-yaml.md)
 * [Detection & Mitigation](detection-and-mitigation/)
   * [Telemetry & Baseline Gaps](detection-and-mitigation/telemetry-and-baseline-gaps.md)
