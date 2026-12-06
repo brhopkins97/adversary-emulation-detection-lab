@@ -14,6 +14,8 @@
   * [Emulation Plan](adversary-catalogue/apt38/emulation-plan/README.md)
     * [Scenario A Infrastructure](adversary-catalogue/apt38/emulation-plan/scenario-a-infrastructure.md)
     * [Scenario A](adversary-catalogue/apt38/emulation-plan/scenario-a.md)
+    * [Scenario B Infrastructure](adversary-catalogue/apt38/emulation-plan/scenario-b-infrastructure.md)
+    * [Scenario B](adversary-catalogue/apt38/emulation-plan/scenario-b.md)
   * [Plan as YAML](adversary-catalogue/apt38/plan-as-yaml.md)
   * [Detection & Mitigation](adversary-catalogue/apt38/detection-and-mitigation/README.md)
     * [Telemetry & Baseline Gaps](adversary-catalogue/apt38/detection-and-mitigation/telemetry-and-baseline-gaps.md)
