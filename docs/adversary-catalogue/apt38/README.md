@@ -40,15 +40,15 @@ The **Operations Flow** chain together the techniques into a logical order as th
 
 
 
-* **Scenario B** is a work in progress
+* **Scenario B** is a work in progress ([Inspired by this](https://ctrlaltintel.com/research/DPRK-Crypto-Heist/))
 
 
 
 The APT38 **Emulation Plan** provides a human-readable, step-by-step and command-by-command implementation of APT38 TTPs. Structurally, the plan is organized into an infrastructure setup guide followed by two distinct operational scenarios, as defined in the Operations Flow. The infrastructure section details how to provision and configure the environment required to execute both scenarios.
 
-Alongside the human-readable documentation is a machine-readable plan implemented in YAML. This YAML file encapsulates all steps, commands, and syntax for both Scenario 1 and Scenario 2, with a schema structured so that every automated step maps directly to its corresponding entry in the human-readable guide.
+Alongside the human-readable documentation is a machine-readable plan implemented in YAML. This YAML file encapsulates all steps, commands, and syntax for both Scenario A and Scenario B, with a schema structured so that every automated step maps directly to its corresponding entry in the human-readable guide.
 
-The **Detection & Mitigation** section provides an end-to-end defensive blueprint for every stage of the kill chain. It maps the exact telemetry required to close visibility gaps, pairs asynchronous detection logic (Sentinel KQL and Sigma) for alert triage with synchronous kernel-level enforcement (eBPF `Sigkill`) mapped to MITRE D3FEND, and documents false-positive tuning for production scalability.
+The **Detection & Mitigation** section provides an end-to-end defensive blueprint for every stage of the kill chain. It maps the specific telemetry required to close visibility gaps, pairs asynchronous detection logic (Sentinel KQL and Sigma) for alert triage with synchronous kernel-level enforcement (eBPF `Sigkill`) mapped to MITRE D3FEND, and documents false-positive tuning opportunities where required.
 
 ## Acknowledgements and References
 
@@ -59,6 +59,6 @@ Below is a list of reputable threat intelligence sources, community and vendor r
 
 ## Responsible Use Statement
 
-This library contains live malware artifacts, payloads, and emulation procedures intended solely for legitamate security research, detection validation, and educational testing within a properly architected, isolated lab environment.
+This library contains live malware artifacts, payloads, and emulation procedures intended solely for legitimate security research, detection validation, and educational testing within a properly architected, isolated lab environment.
 
 * **Guide:** [AWS Malware Architecture Design and Acceptable Use Policy](https://aws.amazon.com/blogs/security/malware-analysis-on-aws-setting-up-a-secure-environment/)
