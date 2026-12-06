@@ -34,7 +34,7 @@ The **Intelligence Summary** overviews the threat actor and details the most rep
 
 The **Operations Flow** chain together the techniques into a logical order as they commonly occur in documented intrusions attributed to APT38. Those chains in turn are broken up into separate scenarios for the purpose of diversity and to showcase a broader range of TTPs:
 
-* **Scenario A** is a work in progress
+* **Scenario A** is a work in progress.
 
 
 
