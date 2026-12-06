@@ -10,9 +10,9 @@ Emulation plans provide a reproducible approach to replicating a specific advers
 
 > The below emulation plans are not completed and represent a work in progress
 
-| Emulation Plan                                                    | Intelligence Summary                                                                                                                                                                                                                         | Scope & Focus                       |
-| ----------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------- |
-| [**APT38**](https://attack.mitre.org/groups/G0082/?googsrc=ai-uk) | State-sponsored North Korean cyber-heist unit specializing in large-scale financially motivated attacks against financial institutions, SWIFT networks, and cryptocurrency exchanges, paired with destructive anti-forensic countermeasures. | Financial, Banking, Crypto, Windows |
+| Emulation Plan                                                    | Intelligence Summary                                                                                                                                                             | Scope & Focus                       |
+| ----------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------- |
+| [**APT38**](https://attack.mitre.org/groups/G0082/?googsrc=ai-uk) | North Korean state-sponsored cyber threat group linked to the Reconnaissance General Bureau that focuses on large-scale financial theft, more recently including cryptocurrency. | Financial, Banking, Crypto, Windows |
 
 ## Directory Structure
 

@@ -8,7 +8,19 @@
 
 ## Adversary Catalogue
 
-* [APT38](adversary-catalogue/apt38.md)
+* [APT38](adversary-catalogue/apt38/README.md)
+  * [Intelligence Summary](adversary-catalogue/apt38/intelligence-summary.md)
+  * [Operations Flow](adversary-catalogue/apt38/operations-flow.md)
+  * [Emulation Plan](adversary-catalogue/apt38/emulation-plan/README.md)
+    * [Scenario A Infrastructure](adversary-catalogue/apt38/emulation-plan/scenario-a-infrastructure.md)
+    * [Scenario A](adversary-catalogue/apt38/emulation-plan/scenario-a.md)
+  * [Plan as YAML](adversary-catalogue/apt38/plan-as-yaml.md)
+  * [Detection & Mitigation](adversary-catalogue/apt38/detection-and-mitigation/README.md)
+    * [Telemetry & Baseline Gaps](adversary-catalogue/apt38/detection-and-mitigation/telemetry-and-baseline-gaps.md)
+    * [Detection Logic (Sentinel KQL & Sigma)](adversary-catalogue/apt38/detection-and-mitigation/detection-logic-sentinel-kql-and-sigma.md)
+    * [Active Mitigation (eBPF, D3FEND, CoA Matrix)](adversary-catalogue/apt38/detection-and-mitigation/active-mitigation-ebpf-d3fend-coa-matrix.md)
+    * [False-Positive Tuning, Edge Cases & Fleet Notes](adversary-catalogue/apt38/detection-and-mitigation/false-positive-tuning-edge-cases-and-fleet-notes.md)
+  * [Changelog](adversary-catalogue/apt38/changelog.md)
 
 ## Evaluation Methodology
 
