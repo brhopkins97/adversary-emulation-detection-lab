@@ -31,3 +31,5 @@
 ## Infrastructure and Tooling
 
 * [Architecture and Pipeline](infrastructure-and-tooling/architecture-and-pipeline.md)
+* [Foundry 🔥](infrastructure-and-tooling/foundry.md)
+* [Anvil 🔨](infrastructure-and-tooling/anvil.md)
