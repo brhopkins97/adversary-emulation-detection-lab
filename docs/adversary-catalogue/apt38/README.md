@@ -62,3 +62,4 @@ Below is a list of reputable threat intelligence sources, community and vendor r
 This library contains live malware artifacts, payloads, and emulation procedures intended solely for legitimate security research, detection validation, and educational testing within a properly architected, isolated lab environment.
 
 * **Guide:** [AWS Malware Architecture Design and Acceptable Use Policy](https://aws.amazon.com/blogs/security/malware-analysis-on-aws-setting-up-a-secure-environment/)
+* **Guide:** [Azure Getting Started with Security Architecture Design](https://learn.microsoft.com/en-us/azure/architecture/security/security-get-started)
