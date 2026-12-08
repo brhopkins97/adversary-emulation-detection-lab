@@ -32,6 +32,14 @@ description: >-
 
 APT38 (aka. _Stardust Chollima_, _Sapphire Sleet, Bluenoroff_) is a Democratic People’s Republic of Korea (DPRK)-nexus adversary that has been active operationally since at least 2015. APT38 is known for conducting operations to generate currency to fund the regime, rather that conducting espionage operations like other Lazarus sub-groups.
 
+{% hint style="info" %}
+Note that **APT38** (`G0082`) is used here as the canonical analytical anchor for DPRK state-sponsored financial operations, while acknowledging vendor clustering overlaps with BlueNoroff / Sapphire Sleet / Stardust Chollima and related campaigns such as TraderTraitor and IT Workers.
+
+
+
+While MITRE ATT\&CK tracks APT38 as a standalone group, frontline incident response across the Web3 ecosystem demonstrates that it functions operationally as a broader umbrella encompassing multiple specialized sub-clusters and task forces. Accordingly, the scenarios in this library model concrete, consistent behaviors observed across this financial-nexus ecosystem rather than asserting rigid attribution to a single isolated unit.
+{% endhint %}
+
 The **Intelligence Summary** overviews the threat actor and details the most reputable and up to date intelligence sources that describe APT38, their motivations, objectives, and observed target industries. It further describes a representative APT38 Operational Flow along with their publicly attributed Tactics, Techniques, and Procedures (TTPs) mapped to MITRE.
 
 The **Operations Flow** chain together the techniques into a logical order as they commonly occur in documented intrusions attributed to APT38. Those chains in turn are broken up into separate scenarios for the purpose of diversity and to showcase a broader range of TTPs:
