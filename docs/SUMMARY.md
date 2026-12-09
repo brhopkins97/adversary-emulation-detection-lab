@@ -2,14 +2,14 @@
 
 * [Adversary Emulation & Detection Library](README.md)
 
-## Documentation and Runbooks
+## <i class="fa-notebook">:notebook:</i> Documentation and Runbooks
 
 * [Quick Start and Environment Setup](documentation-and-runbooks/quick-start-and-environment-setup.md)
 
-## Adversary Catalogue
+## <i class="fa-swords">:swords:</i> Adversary Catalogue
 
 * [APT38](adversary-catalogue/apt38/README.md)
-  * [Intelligence Summary](adversary-catalogue/apt38/intelligence-summary.md)
+  * [APT38 Intelligence Summary](adversary-catalogue/apt38/apt38-intelligence-summary.md)
   * [Operations Flow](adversary-catalogue/apt38/operations-flow.md)
   * [Emulation Plan](adversary-catalogue/apt38/emulation-plan/README.md)
     * [Scenario A Infrastructure](adversary-catalogue/apt38/emulation-plan/scenario-a-infrastructure.md)
@@ -24,11 +24,11 @@
     * [False-Positive Tuning, Edge Cases & Fleet Notes](adversary-catalogue/apt38/detection-and-mitigation/false-positive-tuning-edge-cases-and-fleet-notes.md)
   * [Changelog](adversary-catalogue/apt38/changelog.md)
 
-## Evaluation Methodology
+## <i class="fa-list-timeline">:list-timeline:</i> Evaluation Methodology
 
 * [Detection Engineering and Telemetry Grading](evaluation-methodology/detection-engineering-and-telemetry-grading.md)
 
-## Infrastructure and Tooling
+## <i class="fa-bridge">:bridge:</i> Infrastructure and Tooling
 
 * [Architecture and Pipeline](infrastructure-and-tooling/architecture-and-pipeline.md)
 * [Foundry](infrastructure-and-tooling/foundry.md)
