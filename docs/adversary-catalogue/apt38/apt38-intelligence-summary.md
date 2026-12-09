@@ -1,7 +1,5 @@
 # APT38 Intelligence Summary
 
-### Adver
-
 ***
 
 ## Adversary Metadata
