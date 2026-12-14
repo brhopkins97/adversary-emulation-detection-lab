@@ -1,0 +1,4 @@
+# Quick Reference
+
+<table data-view="cards"><thead><tr><th data-type="content-ref"></th><th></th><th></th><th><select multiple><option value="ELaGymkwD6Ls" label="DPRK" color="blue"></option><option value="ctAzK9NyCBaB" label="Russia" color="blue"></option></select></th><th data-hidden data-card-cover data-type="image">Cover image</th></tr></thead><tbody><tr><td><a href="apt38/">apt38</a></td><td>Nation State</td><td>Banking · Finance · Crypto</td><td><span data-option="ELaGymkwD6Ls">DPRK</span></td><td><a href="../.gitbook/assets/APT38-logo.jpeg">APT38-logo.jpeg</a></td></tr><tr><td><a href="contagious-interview/">contagious-interview</a></td><td>Nation State</td><td>Web3 · Developers · Crypto</td><td><span data-option="ELaGymkwD6Ls">DPRK</span></td><td><a href="../.gitbook/assets/Contagious-Interview-logo.jpeg">Contagious-Interview-logo.jpeg</a></td></tr></tbody></table>
+
