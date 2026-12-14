@@ -8,18 +8,6 @@
 
 ## <i class="fa-swords">:swords:</i> Adversary Catalogue
 
-## The Com
-
-* [Placeholder](the-com/placeholder.md)
-
-## Russia
-
-* [Placeholder](russia/placeholder.md)
-
-## China
-
-* [Placeholder](china/placeholder.md)
-
 ## DPRK
 
 * [APT38](dprk/apt38/README.md)
@@ -52,10 +40,6 @@
     * [Active Mitigation (eBPF, D3FEND, CoA Matrix)](dprk/contagious-interview/detection-and-mitigation/active-mitigation-ebpf-d3fend-coa-matrix.md)
     * [False-Positive Tuning, Edge Cases & Fleet Notes](dprk/contagious-interview/detection-and-mitigation/false-positive-tuning-edge-cases-and-fleet-notes.md)
   * [Changelog](dprk/contagious-interview/changelog.md)
-
-## Iran
-
-* [Placeholder](iran/placeholder.md)
 
 ## <i class="fa-list-timeline">:list-timeline:</i> Evaluation Methodology
 
