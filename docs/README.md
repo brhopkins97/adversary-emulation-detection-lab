@@ -2,7 +2,7 @@
 
 ## Overview
 
-An open-source, [MITRE ATT\&CK Evaluations](https://attackevals.github.io/ael/) inspired purple team library pairing automated lab infrastructure (provisioned with IaC) with binary instrumentation, telemetry analysis, and validated detections (Sigma, Yara, eBPF/Tetragon).
+An open-source, [MITRE ATT\&CK Evaluations](https://attackevals.github.io/ael/) inspired purple team library pairing automated lab infrastructure (provisioned with IaC) with binary instrumentation, telemetry analysis, and validated detections (Sigma, Yara, eBPF).
 
 Emulation plans provide a reproducible approach to replicating a specific adversary from initial access through collection and exfiltration. Each scenario is structured around real-world threat intelligence and pairs offensive execution mechanics with host, kernel, and cloud telemetry analysis.
 
@@ -10,9 +10,10 @@ Emulation plans provide a reproducible approach to replicating a specific advers
 
 > The below emulation plans are not completed and represent a work in progress
 
-| Emulation Plan                                                    | Intelligence Summary                                                                                                                                                             | Scope & Focus                       |
-| ----------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------- |
-| [**APT38**](https://attack.mitre.org/groups/G0082/?googsrc=ai-uk) | North Korean state-sponsored cyber threat group linked to the Reconnaissance General Bureau that focuses on large-scale financial theft, more recently including cryptocurrency. | Financial, Banking, Crypto, Windows |
+| Emulation Plan                                                     | Intelligence Summary                                                                                                                                                                                                              | Scope & Focus                                               |
+| ------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------- |
+| [**APT38**](https://attack.mitre.org/groups/G0082/?googsrc=ai-uk)  | North Korean state-sponsored cyber threat group linked to the Reconnaissance General Bureau that focuses on large-scale financial theft, more recently including cryptocurrency.                                                  | Financial, Banking, Crypto, Windows                         |
+| [**Contagious Interview**](https://attack.mitre.org/groups/G1052/) | North Korean state-sponsored campaign targeting software and Web3 developers through fraudulent technical interviews, malicious repositories, and ClickFix lures to deploy cross-platform credential and cryptocurrency stealers. | Web3, Software Development, Crypto, Linux / macOS / Windows |
 
 ## Directory Structure
 
