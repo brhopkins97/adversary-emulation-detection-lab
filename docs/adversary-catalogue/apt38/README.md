@@ -48,7 +48,7 @@ The **Operations Flow** chain together the techniques into a logical order as th
 
 
 
-* **Scenario B** is a work in progress ([Inspired by this](https://ctrlaltintel.com/research/DPRK-Crypto-Heist/))
+* **Scenario B** is a work in progress
 
 
 
