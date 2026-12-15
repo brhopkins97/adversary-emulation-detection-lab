@@ -4,7 +4,7 @@
 
 ### Purpose & Transparency
 
-AI has become a normal part of daily life in our industry, and this project is not exempt from using it where it makes sense. Using AI for brainstorming ideas, speeding up the provisioning of scaffolding, or organising documentation is useful, but it is a tool in my overall workflow rather than a mechanism to be lazy and shortcut tasks. Every piece of intelligence, script, emulation step, and detection rule in this library has been manually reviewed, tested, and validated by a human before being published. Read on to learn exactly where AI was used and where it wasn't, and why.
+AI is a normal part of working in this industry, and this project uses it where it helps: brainstorming, scaffolding infrastructure, and organising documentation. It assists my workflow but doesn't replace analysis or judgment. The threat research, emulation behaviour and detection logic are my own, and every detection is tested against captured telemetry before it's published. The sections below set out exactly where AI was and wasn't used, and why.
 
 ### Where AI Is Used
 
