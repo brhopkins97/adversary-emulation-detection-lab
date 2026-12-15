@@ -5,6 +5,7 @@
 ## <i class="fa-notebook">:notebook:</i> Documentation and Runbooks
 
 * [Quick Start and Environment Setup](documentation-and-runbooks/quick-start-and-environment-setup.md)
+* [AI & LLM Usage Statement](documentation-and-runbooks/ai-and-llm-usage-statement.md)
 
 ## <i class="fa-swords">:swords:</i> Adversary Catalogue
 
